@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_nrd2013_hospital_load",
+  "source_file": "Data Initilization/HCUP/NRD/NRD Load 2013.sas",
+  "source_blob_sha": "20e9c7fff4785939af9de9297d16f69a1fb15ac0",
+  "source_commit": "753a27837fb579e93746de40c2827f4aba0a1a2a",
+  "notes": "NRD 2013 Hospital loader: PROC FORMAT invalues + DATA step reading the csv; path redirected to a sample csv (8 rows) written to WORK by autoexec.sas"
+}
